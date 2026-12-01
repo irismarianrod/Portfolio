@@ -15,32 +15,113 @@
 
 * {
    margin: 0;
+   padding: 0;
 }
 
+/*header*/
 .cabecera {
    background-color: var(--color-primario);
-   height: 50px;
+   height: 3pc;
    width: 100%;
+   background: linear-gradient(blue, rgb(97, 32, 138));
+   position: sticky;
+   top: 0;
+   z-index: 1;
+   border-bottom: 2px solid black;
 }
 
 .cabecera-interior {
-   display: flex;
-   justify-content:space-around;
-   align-items: center;
+   position: relative;
    height: 100%;
    width: 80%;
    margin: 0 auto;
-   
 }
 
-.menu-lista {
-   display: flex;
+.logo {
+   font-family: monospace;
+   position: absolute;
+   text-align: left;
+   top: 50%;
+   transform: translateY(-50%);
+   text-decoration: none;
+   color: white;
+}
+
+.logo-punto {
+   color: aqua;
+}
+
+.menu {
+  text-align: right;
+  line-height: 50px;
+}
+
+.menu-lista li{
+   display: inline-block;
+   text-decoration: none;
    list-style-type: none;
-   gap: 20px;
 }
 
-.cabecera a {
+.menu-lista a {
    text-decoration: none;
    color: var(--color-acento);
    font-family: var(--fuente-principal);
 }
+
+/*presentación*/
+.presentacion {
+   background-color: aqua;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   padding: 5pc;
+}
+
+.estado {
+   background-color: rgb(154, 154, 227);
+   border-radius: 999px;
+}
+
+.estado-punto {
+   background-color: blue;
+}
+
+.avatar {
+   border-radius: 999px;
+   border: 3px solid darkblue;
+   margin: 10px;
+}
+
+.presentacion-titulo {
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+.boton-primario {
+   text-decoration: none;
+   color: white;
+   background-color: rgb(1, 1, 57);
+   border-radius: 7px;
+   padding: 10px;
+}
+
+.boton-secundario {
+   text-decoration: none;
+   color: rgb(0, 0, 0);
+   background-color: rgb(255, 255, 255);
+   border-radius: 7px;
+   margin: 10px;
+   border-style: dashed;
+}
+
+/*sobre mí*/
+
+/*proyectos*/
+
+/*habilidades*/
+
+/*formación*/
+
+/*contacto*/
+
+/*footer*/
