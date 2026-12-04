@@ -192,6 +192,7 @@ section {
    background-color: var(--color-seccion-alterna);
    margin: auto;
    padding: 5em;
+   border-bottom: 1px solid black;
 }
 
 .proyecto {
@@ -270,7 +271,9 @@ pre {
 }
 
 /*habilidades*/
-
+.seccion {
+   border-bottom: 1px solid black;
+}
 /*formación*/
 
 /*contacto*/
@@ -282,7 +285,6 @@ pre {
    height: 3em;
    width: 100%;
    text-align: center;
-   border-top: 1px solid var(--color-borde);
 }
 
 .pie p{
