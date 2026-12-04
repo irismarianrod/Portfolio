@@ -5,19 +5,52 @@
    3. Una sección por bloque, en el orden de la página */
 
 :root {
-   /*COLORES*/
+   /* COLORES */
    --color-primario: #5f8fd7;
    --color-acento: #fff;
+   --color-hover: aqua;
+   --color-borde: black;
+   --color-blanco: white;
+   --color-negro: black;
+   --color-presentacion: aqua;
+   --color-estado: rgb(154, 154, 227);
+   --color-boton-primario: rgb(1, 1, 57);
+   --color-seccion-alterna: rgb(212, 212, 212);
+   --color-codigo-fondo: rgb(28, 22, 52);
+   --color-pre-fondo: rgb(16, 17, 33);
+   --color-aprendido: aquamarine;
+   --color-outline: red;
+   --color-fondo: rgb(210, 200, 225);
 
-   /*TIPOGRAFÍA*/
+   /* TIPOGRAFÍA */
    --fuente-principal: Arial, Helvetica, sans-serif;
+   --fuente-codigo: monospace;
 }
 
 * {
    margin: 0;
    padding: 0;
-   /* box-sizing: border-box; */
-   outline: 1px solid red;
+   box-sizing: border-box;
+   /* outline: 1px solid var(--color-outline); */
+   font-family: var(--fuente-principal);
+}
+
+html {
+   background-color: var(--color-fondo);
+}
+
+/* mismo ancho secciones */
+/* .presentacion, section, .seccion-alterna {
+   width: 70%;
+   margin: auto;
+} */
+
+.boton-primario:hover {
+   background-color: var(--color-primario);
+}
+
+.menu-lista a:hover {
+   color: var(--color-hover);
 }
 
 /*header*/
@@ -27,7 +60,7 @@
    position: sticky;
    top: 0;
    z-index: 10;
-   border-bottom: 2px solid black;
+   border-bottom: 1px solid var(--color-borde);
 }
 
 .cabecera-interior {
@@ -41,20 +74,20 @@
    font-family: monospace;
    position: absolute;
    left: 0;
-   
    text-decoration: none;
-   color: white;
+   color: var(--color-blanco);
 }
 
 .logo-punto {
-   color: aqua;
+   color: var(--color-hover);
+   font-family: monospace;
 }
 
 .menu {
    text-align: right;
    font-size: 14px;
    white-space: nowrap;
-   
+
 }
 
 .menu-lista li{
@@ -71,20 +104,21 @@
 
 /*presentación*/
 .presentacion {
-   background-color: aqua;
+   /* background-color: var(--color-presentacion); */
    display: inline-block;
    margin: auto;
    padding: 5em;
 }
 
 .estado {
-   background-color: rgb(154, 154, 227);
+   background-color: var(--color-estado);
    border-radius: 999px;
+   color: var(--color-acento);
 }
 
 .estado-punto {
    display: inline-block;
-   background-color: #fff;
+   background-color: var(--color-blanco);
    width: 8px;
    height: 8px;
    border-radius: 50%;
@@ -93,7 +127,7 @@
 
 .avatar {
    border-radius: 50%;
-   border: 3px solid #fff;
+   border: 3px solid var(--color-blanco);
    margin: 1em;
 }
 
@@ -119,46 +153,49 @@
 
 .boton-primario {
    text-decoration: none;
-   color: white;
-   background-color: rgb(1, 1, 57);
+   color: var(--color-blanco);
+   background-color: var(--color-boton-primario);
    border-radius: 7px;
    padding: 10px;
 }
 
 .boton-secundario {
    text-decoration: none;
-   color: rgb(0, 0, 0);
-   background-color: rgb(255, 255, 255);
+   color: var(--color-negro);
+   background-color: var(--color-blanco);
    border-radius: 7px;
    margin: 10px;
-   border: 2px dashed black;
+   border: 1px dashed var(--color-borde);
    padding: 10px;
 }
 
 /*sobre mí*/
+.seccion-etiqueta, .seccion-titulo {
+   text-align: start;
+}
+
 main {
    display: block;
    text-align: center;
 }
 
 section {
-   background-color: #5f8fd7;
    text-align: center;
 }
 
 #sobre-mi {
-   border-bottom: 2px solid black;
+   border-bottom: 1px solid var(--color-borde);
 }
 
 /*proyectos*/
-#proyectos {
-   background-color: rgb(212, 212, 212);
+.seccion-alterna {
+   background-color: var(--color-seccion-alterna);
    margin: auto;
    padding: 5em;
 }
 
 .proyecto {
-   background-color: #fff;
+   background-color: var(--color-blanco);
    padding: 10px;
    border-radius: 10px;
 }
@@ -185,7 +222,7 @@ section {
 
 .insignias li {
    display: inline-block;
-   background-color: #5f8fd7;
+   background-color: var(--color-primario);
    border-radius: 999px;
    padding: 5px;
    list-style-type: none;
@@ -201,22 +238,22 @@ section {
 
 .codigo-fichero {
    text-align: start;
-   border-bottom: 2px solid black;
+   border-bottom: 1px solid var(--color-borde);
    padding: 5px;
-   color: white;
+   color: var(--color-blanco);
    font-family: monospace;
-   background-color: rgb(28, 22, 52);
+   background-color: var(--color-codigo-fondo);
 }
 
 pre {
-   background-color: rgb(16, 17, 33);
-   color: white;
+   background-color: var(--color-pre-fondo);
+   color: var(--color-blanco);
    font-family: monospace;
    overflow-x: auto;
 }
 
 .proyecto-aprendido {
-   background-color: aquamarine;
+   background-color: var(--color-aprendido);
    padding: 10px;
    font-family: Arial, Helvetica, sans-serif;
    font-size: small;
@@ -245,11 +282,11 @@ pre {
    height: 3em;
    width: 100%;
    text-align: center;
-   border-top: 2px solid black;
+   border-top: 1px solid var(--color-borde);
 }
 
 .pie p{
    padding-top: 1rem;
-   color: #fff;
+   color: var(--color-blanco);
+   font-family: Arial, Helvetica, sans-serif;
 }
-
