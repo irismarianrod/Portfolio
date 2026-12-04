@@ -35,7 +35,6 @@
    margin: 0;
    padding: 0;
    box-sizing: border-box;
-   outline: 1px solid red;
    font-family: var(--fuente-principal);
 }
 
@@ -125,6 +124,7 @@ html {
    display: inline-block;
    margin: auto;
    padding: 5em;
+   text-align: center;
 }
 
 
@@ -132,19 +132,19 @@ html {
    background-color: var(--color-estado-fondo);
    border-radius: 999px;
    color: var(--color-estado-letra);
-   position: relative;
-   text-align: center;
+   margin: auto;
+   width: fit-content;
+   padding: 8px;
+   font-size: small;
 }
 
 .estado-punto {
    display: inline-block;
-   position: absolute;
    background-color: var(--color-estado-letra);
    width: 8px;
    height: 8px;
    border-radius: 50%;
-   top: 5px;
-   left: 2rem;
+   margin-right: 0.5rem;
 }
 
 
@@ -152,13 +152,15 @@ html {
    border-radius: 50%;
    border: 3px solid var(--color-blanco);
    margin: 1em;
+   height: auto;
    box-shadow: 0cap 0px 6px 2px rgb(0 0 0 / 0.15);
 }
 
 
 .presentacion-titulo {
-   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-   margin: 1em;
+   font-family:Arial, Helvetica, sans-serif;
+   margin: 1rem 0 0.5rem 0;
+   font-size: 4.5ch
    /* font-weight: 700; */
 }
 
@@ -216,10 +218,13 @@ main {
 
 section {
    text-align: center;
+   width: 80%;
+   margin: auto;
+   padding: 5em;
 }
 
 
-#sobre-mi {
+.seccion {
    border-bottom: 1px solid var(--color-borde);
 }
 
@@ -229,23 +234,26 @@ section {
    margin: auto;
    padding: 5em;
    border-bottom: 1px solid black;
-   
-
-.contenedor {
-   padding: 2rem;
-   background-color:rgb(181, 202, 220);
 }
+
+.seccion-etiqueta {
+   font-family: monospace;
+   margin-bottom: 0.5em;
 }
 
 .proyecto {
    background-color: var(--color-blanco);
-   padding: 10px;
-   border-radius: 10px;
+   padding: 2rem;
+   border-radius: 1rem;
+   margin-bottom: 2rem;
+   box-shadow: 0px 5px 8px 4px rgb(0 0 0 / 0.15);
+
 }
 
 .seccion-intro {
    text-align: start;
    padding: 10px 0 10px 0;
+   margin-bottom: 2rem;
 }
 
 
@@ -259,23 +267,26 @@ section {
    text-align:start;
    font-size: smaller;
    font-family: monospace;
+   margin: 10px 0px 10px 0px;
 }
 
 
 .proyecto-titulo {
    text-align:start;
    font-family: Arial, Helvetica, sans-serif;
+   margin: 10px 0px 10px 0px;
 }
 
 
 .insignias {
    text-align: start;
+   margin: 10px 0px 20px 0px;
 }
 
 
 .insignias li {
    display: inline-block;
-   background-color: var(--color-primario);
+   background-color: var(--color-hover);
    border-radius: 999px;
    padding: 5px;
    list-style-type: none;
@@ -288,8 +299,8 @@ section {
    text-align:justify;
    font-family: Arial, Helvetica, sans-serif;
    font-size: small;
+   margin: 10px 0px 15px 0px;
 }
-
 
 .codigo-fichero {
    text-align: start;
@@ -298,6 +309,8 @@ section {
    color: var(--color-blanco);
    font-family: monospace;
    background-color: var(--color-codigo-fondo);
+   border-top-left-radius: 0.5rem;
+   border-top-right-radius: 0.5rem;
 }
 
 
@@ -306,6 +319,9 @@ pre {
    color: var(--color-blanco);
    font-family: monospace;
    overflow-x: auto;
+   border-bottom-left-radius: 0.5rem;
+   border-bottom-right-radius: 0.5rem;
+   margin-bottom: 1rem;
 }
 
 
@@ -316,11 +332,13 @@ pre {
    font-size: small;
    border-radius: 10px;
    text-align: justify;
+   margin-bottom: 0.8rem;
 }
 
 
 .proyecto-enlaces {
    text-align: start;
+   margin: 1rem 0 0 0;
 }
 
 
@@ -338,6 +356,7 @@ pre {
 .linea-tiempo {
    border-left: 2px solid blue;
    list-style: none;
+   margin: 1rem 0 1rem 0;
 }
 
 .hito-actual, .hito {
@@ -350,8 +369,6 @@ pre {
    width: 10px;
    height: 10px;
    border-radius: 999px;
-   left: -6px;
-   top: 3px;
 }
 
 .hito-punto {
@@ -361,17 +378,26 @@ pre {
    height: 10px;
    border: 2px solid blue;
    border-radius: 999px;
-   left: -6px;
+   left: -5.5px;
    top: 3px;
 }
 
 .hito-fecha {
    font-family: monospace;
+   margin: 0.5rem 0 0.5rem 0;
 }
 
 .hito-fecha, .hito-titulo, .hito-texto {
    text-align: start;
    padding-left: 20px;
+}
+
+.hito-titulo {
+   margin: 0.5rem 0 0.5rem 0;
+}
+
+.hito-texto {
+   margin: 0 0 1.5rem 0;
 }
 
 /*contacto*/
