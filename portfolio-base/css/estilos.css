@@ -7,7 +7,7 @@
 :root {
    /*COLORES*/
    --color-primario: #5f8fd7;
-   --color-acento: white;
+   --color-acento: #fff;
 
    /*TIPOGRAFÍA*/
    --fuente-principal: Arial, Helvetica, sans-serif;
@@ -16,33 +16,32 @@
 * {
    margin: 0;
    padding: 0;
+   /* box-sizing: border-box; */
+   outline: 1px solid red;
 }
 
 /*header*/
 .cabecera {
    background-color: var(--color-primario);
-   height: 3pc;
-   width: 100%;
-   background: linear-gradient(blue, rgb(97, 32, 138));
+   height: 3em;
    position: sticky;
    top: 0;
-   z-index: 1;
+   z-index: 10;
    border-bottom: 2px solid black;
 }
 
 .cabecera-interior {
    position: relative;
-   height: 100%;
    width: 80%;
-   margin: 0 auto;
+   margin: auto;
+   top: 1.1em
 }
 
 .logo {
    font-family: monospace;
    position: absolute;
-   text-align: left;
-   top: 50%;
-   transform: translateY(-50%);
+   left: 0;
+   
    text-decoration: none;
    color: white;
 }
@@ -52,14 +51,16 @@
 }
 
 .menu {
-  text-align: right;
-  line-height: 50px;
+   text-align: right;
+   font-size: 14px;
+   white-space: nowrap;
+   
 }
 
 .menu-lista li{
    display: inline-block;
-   text-decoration: none;
    list-style-type: none;
+   margin-left: 10px;
 }
 
 .menu-lista a {
@@ -71,11 +72,9 @@
 /*presentación*/
 .presentacion {
    background-color: aqua;
-   display: flex;
-   justify-content: center;
-   align-items: center;
-   text-align: center;
-   padding: 5pc;
+   display: inline-block;
+   margin: auto;
+   padding: 5em;
 }
 
 .estado {
@@ -83,18 +82,24 @@
    border-radius: 999px;
 }
 
-.estado-punto {
-   background-color: blue;
-}
-
 .avatar {
    border-radius: 999px;
-   border: 3px solid darkblue;
-   margin: 10px;
+   border: 3px solid #fff;
+   margin: 1em;
 }
 
 .presentacion-titulo {
    font-family: Arial, Helvetica, sans-serif;
+   margin: 1em;
+}
+
+.presentacion-botones {
+   margin: 1rem;
+}
+
+.boton-primario, .boton-secundario {
+   display: inline-block;
+   padding: 10px 20px;
 }
 
 .boton-primario {
@@ -111,11 +116,20 @@
    background-color: rgb(255, 255, 255);
    border-radius: 7px;
    margin: 10px;
-   border-style: dashed;
+   border: 2px dashed black;
+   padding: 10px;
 }
 
 /*sobre mí*/
+main {
+   display: block;
+   text-align: center;
+}
 
+section {
+   background-color: #5f8fd7;
+   text-align: center;
+}
 /*proyectos*/
 
 /*habilidades*/
@@ -125,3 +139,17 @@
 /*contacto*/
 
 /*footer*/
+
+.pie {
+   background-color: var(--color-primario);
+   height: 3em;
+   width: 100%;
+   text-align: center;
+   border-top: 2px solid black;
+}
+
+.pie p{
+   padding-top: 1rem;
+   color: #fff;
+}
+
