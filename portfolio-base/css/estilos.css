@@ -4,40 +4,46 @@
    2. Reset y estilos base
    3. Una sección por bloque, en el orden de la página */
 
+
 :root {
    /* COLORES */
-   --color-primario: #5f8fd7;
+   --color-primario: #0151c9;
    --color-acento: #fff;
-   --color-hover: aqua;
-   --color-borde: black;
+   --color-hover: rgb(0, 255, 255);
+   --color-borde: rgb(195, 195, 165);
    --color-blanco: white;
    --color-negro: black;
    --color-presentacion: aqua;
-   --color-estado: rgb(154, 154, 227);
+   --color-estado-fondo: rgb(143, 235, 169);
+   --color-estado-letra: rgb(0, 79, 22);
    --color-boton-primario: rgb(1, 1, 57);
-   --color-seccion-alterna: rgb(212, 212, 212);
+   --color-seccion-alterna: rgb(255, 255, 255);
    --color-codigo-fondo: rgb(28, 22, 52);
    --color-pre-fondo: rgb(16, 17, 33);
    --color-aprendido: aquamarine;
-   --color-outline: red;
-   --color-fondo: rgb(210, 200, 225);
+   /* --color-outline: red; */
+   --color-fondo: linear-gradient(#efeff2, rgb(223, 224, 237));
+
 
    /* TIPOGRAFÍA */
    --fuente-principal: Arial, Helvetica, sans-serif;
    --fuente-codigo: monospace;
 }
 
+
 * {
    margin: 0;
    padding: 0;
    box-sizing: border-box;
-   /* outline: 1px solid var(--color-outline); */
+   outline: 1px solid red;
    font-family: var(--fuente-principal);
 }
 
+
 html {
-   background-color: var(--color-fondo);
+   background-image: var(--color-fondo);
 }
+
 
 /* mismo ancho secciones */
 /* .presentacion, section, .seccion-alterna {
@@ -45,13 +51,16 @@ html {
    margin: auto;
 } */
 
+
 .boton-primario:hover {
-   background-color: var(--color-primario);
+   background-color: var(--color-hover);
 }
+
 
 .menu-lista a:hover {
    color: var(--color-hover);
 }
+
 
 /*header*/
 .cabecera {
@@ -63,12 +72,14 @@ html {
    border-bottom: 1px solid var(--color-borde);
 }
 
+
 .cabecera-interior {
    position: relative;
    width: 80%;
    margin: auto;
    top: 1.1em
 }
+
 
 .logo {
    font-family: monospace;
@@ -78,17 +89,21 @@ html {
    color: var(--color-blanco);
 }
 
+
 .logo-punto {
    color: var(--color-hover);
    font-family: monospace;
 }
+
 
 .menu {
    text-align: right;
    font-size: 14px;
    white-space: nowrap;
 
+
 }
+
 
 .menu-lista li{
    display: inline-block;
@@ -96,11 +111,13 @@ html {
    margin-left: 10px;
 }
 
+
 .menu-lista a {
    text-decoration: none;
    color: var(--color-acento);
    font-family: var(--fuente-principal);
 }
+
 
 /*presentación*/
 .presentacion {
@@ -110,54 +127,69 @@ html {
    padding: 5em;
 }
 
+
 .estado {
-   background-color: var(--color-estado);
+   background-color: var(--color-estado-fondo);
    border-radius: 999px;
-   color: var(--color-acento);
+   color: var(--color-estado-letra);
+   position: relative;
+   text-align: center;
 }
 
 .estado-punto {
    display: inline-block;
-   background-color: var(--color-blanco);
+   position: absolute;
+   background-color: var(--color-estado-letra);
    width: 8px;
    height: 8px;
    border-radius: 50%;
-   margin-right: 0.3em;
+   top: 5px;
+   left: 2rem;
 }
+
 
 .avatar {
    border-radius: 50%;
    border: 3px solid var(--color-blanco);
    margin: 1em;
+   box-shadow: 0cap 0px 6px 2px rgb(0 0 0 / 0.15);
 }
 
+
 .presentacion-titulo {
-   font-family: Arial, Helvetica, sans-serif;
+   font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
    margin: 1em;
-   font-weight: 800;
+   /* font-weight: 700; */
 }
+
 
 .presentacion-rol {
    font-family: monospace;
    margin-bottom: 1rem;
+   color: var(--color-primario);
 }
+
 
 .presentacion-botones {
    margin: 1rem;
 }
 
+
 .boton-primario, .boton-secundario {
    display: inline-block;
    padding: 10px 20px;
+   box-shadow: 0px 2px 6px 2px rgb(0 0 0 / 0.15);
 }
+
 
 .boton-primario {
    text-decoration: none;
    color: var(--color-blanco);
-   background-color: var(--color-boton-primario);
+   background-color: var(--color-primario);
    border-radius: 7px;
    padding: 10px;
 }
+
 
 .boton-secundario {
    text-decoration: none;
@@ -169,30 +201,40 @@ html {
    padding: 10px;
 }
 
+
 /*sobre mí*/
 .seccion-etiqueta, .seccion-titulo {
    text-align: start;
 }
+
 
 main {
    display: block;
    text-align: center;
 }
 
+
 section {
    text-align: center;
 }
+
 
 #sobre-mi {
    border-bottom: 1px solid var(--color-borde);
 }
 
+
 /*proyectos*/
 .seccion-alterna {
-   background-color: var(--color-seccion-alterna);
    margin: auto;
    padding: 5em;
    border-bottom: 1px solid black;
+   
+
+.contenedor {
+   padding: 2rem;
+   background-color:rgb(181, 202, 220);
+}
 }
 
 .proyecto {
@@ -201,10 +243,17 @@ section {
    border-radius: 10px;
 }
 
+.seccion-intro {
+   text-align: start;
+   padding: 10px 0 10px 0;
+}
+
+
 .proyecto img {
    width: 70%;
    height: auto;
 }
+
 
 .proyecto-curso {
    text-align:start;
@@ -212,14 +261,17 @@ section {
    font-family: monospace;
 }
 
+
 .proyecto-titulo {
    text-align:start;
    font-family: Arial, Helvetica, sans-serif;
 }
 
+
 .insignias {
    text-align: start;
 }
+
 
 .insignias li {
    display: inline-block;
@@ -231,11 +283,13 @@ section {
    font-size: small;
 }
 
+
 .proyecto-cuerpo .descripcion {
    text-align:justify;
    font-family: Arial, Helvetica, sans-serif;
    font-size: small;
 }
+
 
 .codigo-fichero {
    text-align: start;
@@ -246,12 +300,14 @@ section {
    background-color: var(--color-codigo-fondo);
 }
 
+
 pre {
    background-color: var(--color-pre-fondo);
    color: var(--color-blanco);
    font-family: monospace;
    overflow-x: auto;
 }
+
 
 .proyecto-aprendido {
    background-color: var(--color-aprendido);
@@ -262,24 +318,66 @@ pre {
    text-align: justify;
 }
 
+
 .proyecto-enlaces {
    text-align: start;
 }
+
 
 .proyecto-enlaces a {
    text-decoration: none;
 }
 
+
 /*habilidades*/
 .seccion {
    border-bottom: 1px solid black;
 }
+
 /*formación*/
+.linea-tiempo {
+   border-left: 2px solid blue;
+   list-style: none;
+}
+
+.hito-actual, .hito {
+   position: relative;
+}
+
+.hito-actual .hito-punto {
+   position: absolute;
+   background-color: blue;
+   width: 10px;
+   height: 10px;
+   border-radius: 999px;
+   left: -6px;
+   top: 3px;
+}
+
+.hito-punto {
+   position: absolute;
+   background-color: rgb(255, 255, 255);
+   width: 10px;
+   height: 10px;
+   border: 2px solid blue;
+   border-radius: 999px;
+   left: -6px;
+   top: 3px;
+}
+
+.hito-fecha {
+   font-family: monospace;
+}
+
+.hito-fecha, .hito-titulo, .hito-texto {
+   text-align: start;
+   padding-left: 20px;
+}
 
 /*contacto*/
 
-/*footer*/
 
+/*footer*/
 .pie {
    background-color: var(--color-primario);
    height: 3em;
@@ -287,8 +385,10 @@ pre {
    text-align: center;
 }
 
+
 .pie p{
    padding-top: 1rem;
    color: var(--color-blanco);
    font-family: Arial, Helvetica, sans-serif;
 }
+
