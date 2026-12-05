@@ -8,10 +8,9 @@
 :root {
    /* COLORES */
    --color-primario: #594274;
-   --color-acento: #fff;
    --color-hover: #ed91c5;
    --color-borde: #b9a5d1;
-   --color-blanco: white;
+   --color-blanco: #fff;
    --color-negro: #30243d;
    --color-presentacion: #e9e1f2;
    --color-estado-fondo: #f9e1ef;
@@ -28,6 +27,14 @@
    /* TIPOGRAFÍA */
    --fuente-principal: Arial, Helvetica, sans-serif;
    --fuente-codigo: monospace;
+
+   /* SOMBRAS */
+   --sombra-avatar: 0cap 0px 6px 2px rgb(0 0 0 / 0.15);
+   --sombra-botones: 0px 2px 6px 2px rgb(0 0 0 / 0.15);
+   --sombra-lista: 5px 5px 0px 2px #b34d89;
+   --sombra-proyecto: 0px 5px 8px 4px rgb(0 0 0 / 0.15);
+   --sombra-ficha: 0 5px 15px #59427422;
+   --sombra-contacto: 0px 5px 8px 4px rgb(0 0 0 / 0.15);
 }
 
 
@@ -81,7 +88,7 @@ html {
 
 
 .logo {
-   font-family: monospace;
+   font-family: var(--fuente-codigo);
    position: absolute;
    left: 0;
    text-decoration: none;
@@ -91,7 +98,7 @@ html {
 
 .logo-punto {
    color: var(--color-hover);
-   font-family: monospace;
+   font-family: var(--fuente-codigo);
 }
 
 
@@ -113,7 +120,7 @@ html {
 
 .menu-lista a {
    text-decoration: none;
-   color: var(--color-acento);
+   color: var(--color-blanco);
    font-family: var(--fuente-principal);
 }
 
@@ -153,12 +160,12 @@ html {
    border: 3px solid var(--color-blanco);
    margin: 1em;
    height: auto;
-   box-shadow: 0cap 0px 6px 2px rgb(0 0 0 / 0.15);
+   box-shadow: var(--sombra-avatar);
 }
 
 
 .presentacion-titulo {
-   font-family:Arial, Helvetica, sans-serif;
+   font-family: var(--fuente-principal);
    margin: 1rem 0 0.5rem 0;
    font-size: 4.5ch
    /* font-weight: 700; */
@@ -166,7 +173,7 @@ html {
 
 
 .presentacion-rol {
-   font-family: monospace;
+   font-family: var(--fuente-codigo);
    margin-bottom: 1rem;
    color: var(--color-primario);
 }
@@ -180,7 +187,7 @@ html {
 .boton-primario, .boton-secundario {
    display: inline-block;
    padding: 10px 20px;
-   box-shadow: 0px 2px 6px 2px rgb(0 0 0 / 0.15);
+   box-shadow: var(--sombra-botones);
 }
 
 
@@ -210,7 +217,7 @@ html {
 }
 
 .seccion-etiqueta {
-   font-family: monospace;
+   font-family: var(--fuente-codigo);
 }
 
 
@@ -243,7 +250,7 @@ section {
    padding: 3rem;
    margin: 1rem 0 0 0;
    border-radius: 1rem;
-   box-shadow: 5px 5px 0px 2px #b34d89;
+   box-shadow: var(--sombra-lista);
    list-style:none;
    color:#38294f
 }
@@ -265,7 +272,7 @@ section {
    background-color: var(--color-blanco);
    border-radius: 1rem;
    margin-bottom: 2rem;
-   box-shadow: 0px 5px 8px 4px rgb(0 0 0 / 0.15);
+   box-shadow: var(--sombra-proyecto);
    overflow: hidden;
 }
 
@@ -291,13 +298,13 @@ section {
 .proyecto-curso {
    text-align: start;
    font-size: smaller;
-   font-family: monospace;
+   font-family: var(--fuente-codigo);
    margin: 0 0 10px 0;
 }
 
 .proyecto-titulo {
    text-align: start;
-   font-family: Arial, Helvetica, sans-serif;
+   font-family: var(--fuente-principal);
    margin: 10px 0;
 }
 
@@ -312,13 +319,13 @@ section {
    border-radius: 999px;
    padding: 5px;
    list-style-type: none;
-   font-family: monospace;
+   font-family: var(--fuente-codigo);
    font-size: small;
 }
 
 .proyecto-cuerpo .descripcion {
    text-align: justify;
-   font-family: Arial, Helvetica, sans-serif;
+   font-family: var(--fuente-principal);
    font-size: small;
    margin: 10px 0 15px 0;
    padding: 0;
@@ -338,7 +345,7 @@ section {
    border-bottom: 1px solid var(--color-borde);
    padding: 8px 12px;
    color: var(--color-blanco);
-   font-family: monospace;
+   font-family: var(--fuente-codigo);
    font-size: small;
    background-color: var(--color-codigo-fondo);
    margin: 0;
@@ -375,7 +382,7 @@ section {
 .proyecto-aprendido {
    background-color: var(--color-aprendido);
    padding: 10px;
-   font-family: Arial, Helvetica, sans-serif;
+   font-family: var(--fuente-principal);
    font-size: small;
    border-radius: 10px;
    text-align: justify;
@@ -411,7 +418,7 @@ section {
   background-color: #fffaff;
   border: 2px solid #b9a5d1;
   border-radius: 12px;
-  box-shadow: 0 5px 15px #59427422;
+  box-shadow: var(--sombra-ficha);
 }
 
 .ficha-cabecera {
@@ -565,7 +572,7 @@ section {
 }
 
 .hito-fecha {
-   font-family: monospace;
+   font-family: var(--fuente-codigo);
    margin: 0.5rem 0 0.5rem 0;
    color: #594274;
 }
@@ -590,7 +597,7 @@ section {
    padding: 2rem;
    border-radius: 1rem;
    margin-bottom: 2rem;
-   box-shadow: 0px 5px 8px 4px rgb(0 0 0 / 0.15);
+   box-shadow: var(--sombra-contacto);
 }
 
 .contacto-texto {
@@ -625,6 +632,6 @@ section {
 .pie p{
    padding-top: 1rem;
    color: var(--color-blanco);
-   font-family: Arial, Helvetica, sans-serif;
+   font-family: var(--fuente-principal);
    font-size: small;
 }
