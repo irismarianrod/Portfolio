@@ -7,22 +7,22 @@
 
 :root {
    /* COLORES */
-   --color-primario: #0151c9;
+   --color-primario: #594274;
    --color-acento: #fff;
-   --color-hover: rgb(0, 255, 255);
-   --color-borde: rgb(195, 195, 165);
+   --color-hover: #ed91c5;
+   --color-borde: #b9a5d1;
    --color-blanco: white;
-   --color-negro: black;
-   --color-presentacion: aqua;
-   --color-estado-fondo: rgb(143, 235, 169);
-   --color-estado-letra: rgb(0, 79, 22);
-   --color-boton-primario: rgb(1, 1, 57);
+   --color-negro: #30243d;
+   --color-presentacion: #e9e1f2;
+   --color-estado-fondo: #f9e1ef;
+   --color-estado-letra: #594274;
+   --color-boton-primario: #38294f;
    --color-seccion-alterna: rgb(255, 255, 255);
-   --color-codigo-fondo: rgb(28, 22, 52);
-   --color-pre-fondo: rgb(16, 17, 33);
-   --color-aprendido: aquamarine;
+   --color-codigo-fondo: rgb(56, 41, 79);
+   --color-pre-fondo: rgb(33, 26, 48);
+   --color-aprendido: #dce9fa;
    /* --color-outline: red; */
-   --color-fondo: linear-gradient(#efeff2, rgb(223, 224, 237));
+   --color-fondo: linear-gradient(#f5effa, #e5eafa);
 
 
    /* TIPOGRAFÍA */
@@ -209,6 +209,10 @@ html {
    text-align: start;
 }
 
+.seccion-etiqueta {
+   font-family: monospace;
+}
+
 
 main {
    display: block;
@@ -224,21 +228,15 @@ section {
 }
 
 
-.seccion {
+/* .seccion {
    border-bottom: 1px solid var(--color-borde);
-}
+} */
 
 
 /*proyectos*/
 .seccion-alterna {
    margin: auto;
    padding: 5em;
-   border-bottom: 1px solid black;
-}
-
-.seccion-etiqueta {
-   font-family: monospace;
-   margin-bottom: 0.5em;
 }
 
 .proyecto {
@@ -336,27 +334,153 @@ pre {
 }
 
 
-.proyecto-enlaces {
-   text-align: start;
-   margin: 1rem 0 0 0;
-}
-
-
-.proyecto-enlaces a {
-   text-decoration: none;
-}
-
-
 /*habilidades*/
-.seccion {
-   border-bottom: 1px solid black;
+/* HABILIDADES */
+
+/* .habilidades .seccion-titulo {
+  color: #38294f;
+} */
+
+.sprite {
+   width: 6rem;
+   height: auto;
 }
+
+.ficha {
+  max-width: 650px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background-color: #fffaff;
+  border: 2px solid #b9a5d1;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px #59427422;
+}
+
+.ficha-cabecera {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #594274;
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.ficha-subtitulo {
+  color: #ed91c5;
+  font-size: 0.75rem;
+  letter-spacing: 3px;
+}
+
+.ficha-cabecera h3 {
+  font-size: 1.8rem;
+  margin: 0.5rem 0;
+  color: #ffffff;
+}
+
+.ficha-rol {
+  font-size: 0.85rem;
+  color: #f9e1ef;
+}
+
+.ficha-datos {
+  padding: 1rem;
+  border: 1px solid #b9a5d1;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  color: #594274;
+  background-color: #dce9fa;
+}
+
+.ficha-datos p {
+  margin: 0.6rem 0;
+  font-size: 0.9rem;
+}
+
+.grupo-habilidades {
+  padding: 1.2rem;
+  margin-bottom: 1.3rem;
+  border: 1px solid #b9a5d1;
+  border-radius: 8px;
+  background-color: #fffaff;
+}
+
+.grupo-habilidades h3 {
+  color: #594274;
+  font-size: 1rem;
+  border-bottom: 1px solid #b9a5d1;
+  padding-bottom: 0.8rem;
+  margin-bottom: 1.2rem;
+}
+
+.habilidad {
+  margin-bottom: 1.2rem;
+}
+
+.habilidad:last-child {
+  margin-bottom: 0;
+}
+
+.habilidad p {
+  color: #594274;
+  font-size: 0.85rem;
+  margin-bottom: 0.5rem;
+}
+
+.habilidad p span {
+  float: right;
+  color: #b34d89;
+  font-size: 0.8rem;
+}
+
+.barra {
+  height: 10px;
+  background-color: #dce9fa;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.barra span {
+  display: block;
+  width: var(--nivel);
+  height: 100%;
+  background-color: var(--color-hover);
+  border-radius: 10px;
+}
+
+.logros {
+  padding: 1rem;
+  margin-top: 1.5rem;
+  background-color: #f9e1ef;
+  border-radius: 8px;
+  color: #594274;
+}
+
+.logros h3 {
+  color: #594274;
+  margin-bottom: 1rem;
+}
+
+.logros p {
+  font-size: 0.85rem;
+  margin: 0.7rem 0;
+}
+
+.ficha-final {
+  text-align: center;
+  color: #594274;
+  font-style: italic;
+  font-size: 0.85rem;
+  margin-top: 2rem;
+}
+/* .seccion {
+   border-bottom: 1px solid black;
+} */
 
 /*formación*/
 .linea-tiempo {
-   border-left: 2px solid blue;
+   border-left: 2px solid #594274;
    list-style: none;
-   margin: 1rem 0 1rem 0;
+   margin: 1rem 0 0 0;
 }
 
 .hito-actual, .hito {
@@ -365,7 +489,7 @@ pre {
 
 .hito-actual .hito-punto {
    position: absolute;
-   background-color: blue;
+   background-color: #ed91c5;
    width: 10px;
    height: 10px;
    border-radius: 999px;
@@ -376,7 +500,7 @@ pre {
    background-color: rgb(255, 255, 255);
    width: 10px;
    height: 10px;
-   border: 2px solid blue;
+   border: 2px solid #594274;
    border-radius: 999px;
    left: -5.5px;
    top: 3px;
@@ -385,6 +509,7 @@ pre {
 .hito-fecha {
    font-family: monospace;
    margin: 0.5rem 0 0.5rem 0;
+   color: #594274;
 }
 
 .hito-fecha, .hito-titulo, .hito-texto {
@@ -398,9 +523,26 @@ pre {
 
 .hito-texto {
    margin: 0 0 1.5rem 0;
+   color: #594274;
 }
 
 /*contacto*/
+#contacto {
+   background-color: var(--color-blanco);
+   padding: 2rem;
+   border-radius: 1rem;
+   margin-bottom: 2rem;
+   box-shadow: 0px 5px 8px 4px rgb(0 0 0 / 0.15);
+}
+
+.contacto-texto {
+   text-align: justify;
+   margin: 1rem 0 1rem 0;
+}
+
+.contacto-enlaces {
+   margin: 1rem 0 1rem 0;
+}
 
 
 /*footer*/
@@ -417,4 +559,3 @@ pre {
    color: var(--color-blanco);
    font-family: Arial, Helvetica, sans-serif;
 }
-
