@@ -227,6 +227,27 @@ section {
    padding: 5em;
 }
 
+.sobre-mi-texto {
+   text-align: justify;
+   margin: 1rem 0 1rem 0;
+}
+
+.sobre-mi-sprite {
+   width: 5rem;
+   height: auto;
+}
+
+.sobre-mi-lista {
+   text-align: center;
+   background-color: white;
+   padding: 3rem;
+   margin: 1rem 0 0 0;
+   border-radius: 1rem;
+   box-shadow: 5px 5px 0px 2px #b34d89;
+   list-style:none;
+   color:#38294f
+}
+
 
 /* .seccion {
    border-bottom: 1px solid var(--color-borde);
@@ -333,9 +354,18 @@ pre {
    margin-bottom: 0.8rem;
 }
 
+.proyecto a {
+   text-decoration: none;
+   color:#38294f;
+}
+
+.proyecto-enlaces {
+   margin-top: 1rem;
+   color:#38294f;
+}
+
 
 /*habilidades*/
-/* HABILIDADES */
 
 /* .habilidades .seccion-titulo {
   color: #38294f;
@@ -465,7 +495,7 @@ pre {
   margin: 0.7rem 0;
 }
 
-.ficha-final {
+.ficha-frase {
   text-align: center;
   color: #594274;
   font-style: italic;
@@ -544,6 +574,16 @@ pre {
    margin: 1rem 0 1rem 0;
 }
 
+.contacto-enlaces img {
+   width: 1rem;
+   height: auto;
+}
+
+.contacto-enlaces a {
+   text-decoration: none;
+   color: var(--color-boton-primario)
+}
+
 
 /*footer*/
 .pie {
@@ -558,4 +598,5 @@ pre {
    padding-top: 1rem;
    color: var(--color-blanco);
    font-family: Arial, Helvetica, sans-serif;
+   font-size: small;
 }
