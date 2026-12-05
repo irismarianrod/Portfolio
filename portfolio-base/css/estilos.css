@@ -254,6 +254,7 @@ section {
 } */
 
 
+
 /*proyectos*/
 .seccion-alterna {
    margin: auto;
@@ -262,11 +263,23 @@ section {
 
 .proyecto {
    background-color: var(--color-blanco);
-   padding: 2rem;
    border-radius: 1rem;
    margin-bottom: 2rem;
    box-shadow: 0px 5px 8px 4px rgb(0 0 0 / 0.15);
+   overflow: hidden;
+}
 
+.proyecto-imagen {
+   display: block;
+   width: 100%;
+   height: auto;
+   object-fit: cover;
+   margin: 0;
+}
+
+.proyecto-cuerpo {
+   padding: 1rem;
+   text-align: left;
 }
 
 .seccion-intro {
@@ -275,33 +288,23 @@ section {
    margin-bottom: 2rem;
 }
 
-
-.proyecto img {
-   width: 70%;
-   height: auto;
-}
-
-
 .proyecto-curso {
-   text-align:start;
+   text-align: start;
    font-size: smaller;
    font-family: monospace;
-   margin: 10px 0px 10px 0px;
+   margin: 0 0 10px 0;
 }
-
 
 .proyecto-titulo {
-   text-align:start;
+   text-align: start;
    font-family: Arial, Helvetica, sans-serif;
-   margin: 10px 0px 10px 0px;
+   margin: 10px 0;
 }
-
 
 .insignias {
    text-align: start;
-   margin: 10px 0px 20px 0px;
+   margin: 10px 0 20px 0;
 }
-
 
 .insignias li {
    display: inline-block;
@@ -313,36 +316,61 @@ section {
    font-size: small;
 }
 
-
 .proyecto-cuerpo .descripcion {
-   text-align:justify;
+   text-align: justify;
    font-family: Arial, Helvetica, sans-serif;
    font-size: small;
-   margin: 10px 0px 15px 0px;
+   margin: 10px 0 15px 0;
+   padding: 0;
+}
+
+.codigo {
+   width: 100%;
+   margin: 1rem 0;
+   background-color: var(--color-pre-fondo);
+   border: 1px solid var(--color-borde);
+   border-radius: 10px;
+   overflow: hidden;
+   text-align: left;
 }
 
 .codigo-fichero {
-   text-align: start;
    border-bottom: 1px solid var(--color-borde);
-   padding: 5px;
+   padding: 8px 12px;
    color: var(--color-blanco);
    font-family: monospace;
+   font-size: small;
    background-color: var(--color-codigo-fondo);
-   border-top-left-radius: 0.5rem;
-   border-top-right-radius: 0.5rem;
+   margin: 0;
 }
 
-
-pre {
+/* Código alineado a la izquierda */
+.codigo pre {
+   display: block;
+   width: 100%;
+   margin: 0;
+   padding: 1rem;
+   box-sizing: border-box;
+   text-align: left;
+   white-space: pre;
    background-color: var(--color-pre-fondo);
    color: var(--color-blanco);
-   font-family: monospace;
+   font-family: var(--fuente-codigo);
+   font-size: small;
+   line-height: 1.6;
    overflow-x: auto;
-   border-bottom-left-radius: 0.5rem;
-   border-bottom-right-radius: 0.5rem;
-   margin-bottom: 1rem;
 }
 
+.codigo code {
+   display: block;
+   width: 100%;
+   margin: 0;
+   padding: 0;
+   text-align: left;
+   font-size: small;
+   font-family: var(--fuente-codigo);
+   color: var(--color-blanco);
+}
 
 .proyecto-aprendido {
    background-color: var(--color-aprendido);
@@ -356,12 +384,12 @@ pre {
 
 .proyecto a {
    text-decoration: none;
-   color:#38294f;
+   color: #38294f;
 }
 
 .proyecto-enlaces {
    margin-top: 1rem;
-   color:#38294f;
+   color: #38294f;
 }
 
 
